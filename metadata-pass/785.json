@@ -1,0 +1,19 @@
+{
+  "name": "StarStone Pass #785",
+  "description": "Access key for StarStone mining on BNB Chain. One pass per wallet, bound to its holder.",
+  "image": "https://areax2.github.io/starstone/metadata-pass/images/785.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Access Pass"
+    },
+    {
+      "trait_type": "Pass Number",
+      "value": 785
+    },
+    {
+      "trait_type": "Holder",
+      "value": "0x256f5ee77565dfd8F177B977d89D835A09886a7D"
+    }
+  ]
+}
